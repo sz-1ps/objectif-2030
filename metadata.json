@@ -1,0 +1,6 @@
+{
+  "name": "Objectif 2030",
+  "description": "Une plateforme citoyenne et géométrique pour signaler, évaluer et suivre les défis régionaux au Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
